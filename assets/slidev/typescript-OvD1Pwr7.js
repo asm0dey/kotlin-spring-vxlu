@@ -1,0 +1,1 @@
+import{n as e}from"../rolldown-runtime-CGguqr29.js";import{n as t,t as n}from"./typescript-DeMP7R-3.js";function r(){return(r=e((()=>{n()})))()}r();export{t as default};
